@@ -82,30 +82,30 @@
 <style>
   :root{
     /* Palette alignée sur l'identité KLINKUP / AQUIKLIN (outil de diagnostic) */
-    --bleu-nuit:#363F47;
-    --bleu-fonce:#2b333a;
-    --bleu:#2b333a;
-    --vert-eau:#4a7c59;
-    --vert-clair:#A5D542;
-    --sable:#f4efe4;
+    --bleu-nuit:#333F48;
+    --bleu-fonce:#333F48;
+    --bleu:#333F48;
+    --vert-eau:#333F48;
+    --vert-clair:#97D700;
+    --sable:#F3F3F3;
     --blanc:#ffffff;
-    --gris:#5c6b66;
-    --gris-clair:#e3ddc9;
+    --gris:#5A6770;
+    --gris-clair:#DDE1E4;
     --radius:14px;
-    --ombre:0 10px 30px rgba(54,63,71,.10);
+    --ombre:0 10px 30px rgba(51,63,72,.10);
     font-size:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   html{scroll-behavior:smooth;}
   body{
-    font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    font-family:Roboto,Arial,sans-serif;
     color:var(--bleu-nuit);
     background:var(--blanc);
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3,h4{
-    font-family:'Georgia', 'Iowan Old Style', serif;
+    font-family:Montserrat,Arial,sans-serif;
     line-height:1.2;
     color:var(--bleu-nuit);
     font-weight:600;
@@ -138,14 +138,14 @@
   /* ---------- Photo placeholders ---------- */
   .photo-slot{
     background:
-      repeating-linear-gradient(135deg, #ece5d4, #ece5d4 10px, #e3ddc9 10px, #e3ddc9 20px);
-    border:2px dashed #c7bc9d;
+      repeating-linear-gradient(135deg, #E9ECEE, #E9ECEE 10px, #DDE1E4 10px, #DDE1E4 20px);
+    border:2px dashed #B9C2C8;
     border-radius:var(--radius);
     display:flex;
     align-items:center;
     justify-content:center;
     text-align:center;
-    color:#6b6252;
+    color:#5A6770;
     font-size:.85rem;
     font-style:italic;
     padding:20px;
@@ -194,14 +194,14 @@
   .fish-card h4{font-size:1rem;margin-bottom:8px;}
   .fish-card p{font-size:.88rem;color:var(--gris);}
   .fish-card .credit{
-    font-size:.72rem;color:#93a3a5;margin-top:10px;font-style:italic;
+    font-size:.72rem;color:#6B7780;margin-top:10px;font-style:italic;
   }
   .fish-card .credit a{text-decoration:underline;}
 
   /* ---------- Info box (partenariat Aquiflor) ---------- */
   .info-box{
-    background:rgba(46,139,116,.07);
-    border:1px solid rgba(46,139,116,.25);
+    background:rgba(151,215,0,.07);
+    border:1px solid rgba(151,215,0,.25);
     border-radius:var(--radius);
     padding:22px 24px;
     margin-top:20px;
@@ -294,7 +294,7 @@
   }
   .back-link:hover{color:var(--vert-eau);}
   .logo{
-    font-family:'Georgia',serif;
+    font-family:Montserrat,Arial,sans-serif;
     font-size:1.5rem;
     font-weight:700;
     letter-spacing:.02em;
@@ -320,9 +320,9 @@
   .btn-primary{
     background:var(--bleu-nuit);
     color:#fff;
-    box-shadow:0 8px 20px rgba(54,63,71,.30);
+    box-shadow:0 8px 20px rgba(51,63,72,.30);
   }
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(54,63,71,.4);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(51,63,72,.4);}
   .btn-ghost{
     border-color:var(--bleu-nuit);
     color:var(--bleu-nuit);
@@ -338,7 +338,7 @@
   .hero{
     position:relative;
     padding:70px 0 100px;
-    background:linear-gradient(180deg, #f7f2e6 0%, #ffffff 100%);
+    background:linear-gradient(180deg, #F3F3F3 0%, #ffffff 100%);
     overflow:hidden;
   }
   .hero-grid{
@@ -426,7 +426,7 @@
     width:44px;height:44px;border-radius:50%;
     background:var(--vert-eau);color:#fff;
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia',serif;font-size:1.05rem;font-weight:700;
+    font-family:Montserrat,Arial,sans-serif;font-size:1.05rem;font-weight:700;
     margin-bottom:16px;
   }
   .approach-card h3{font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px;color:var(--vert-eau);}
@@ -457,9 +457,9 @@
   /* ---------- Climate section ---------- */
   .climate{
     background:var(--bleu-nuit);
-    color:#e8f2f0;
+    color:#FFFFFF;
   }
-  .climate .section-head p{color:#b8d2ce;}
+  .climate .section-head p{color:#D5DBDF;}
   .climate h2{color:#fff;}
   .climate-cols{
     display:grid;grid-template-columns:1fr;gap:36px;
@@ -472,7 +472,7 @@
     padding:30px;
   }
   .climate-card h3{color:#fff;font-size:1.2rem;margin-bottom:12px;}
-  .climate-card p{color:#c9dcd9;font-size:.96rem;}
+  .climate-card p{color:#D5DBDF;font-size:.96rem;}
   .climate-card p + p{margin-top:12px;}
 
   /* ---------- Method / steps ---------- */
@@ -489,7 +489,7 @@
     width:52px;height:52px;border-radius:50%;
     background:var(--vert-eau);color:#fff;
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia',serif;font-size:1.2rem;font-weight:700;
+    font-family:Montserrat,Arial,sans-serif;font-size:1.2rem;font-weight:700;
   }
   .step-body h3{font-size:1.2rem;margin-bottom:8px;}
   .step-body p.desc{color:var(--gris);margin-bottom:14px;font-size:.97rem;}
@@ -546,11 +546,11 @@
   .cta-grid{display:grid;grid-template-columns:1fr;gap:48px;}
   @media(min-width:900px){.cta-grid{grid-template-columns:1fr 1fr;}}
   .cta-section h2{color:#fff;}
-  .cta-section .eyebrow{color:#d7f2ea;}
-  .cta-section p.lead{color:#eaf7f2;}
+  .cta-section .eyebrow{color:#FFFFFF;}
+  .cta-section p.lead{color:#FFFFFF;}
   .cta-list{margin-top:24px;}
   .cta-list li{
-    display:flex;gap:12px;padding:8px 0;font-size:.95rem;color:#eaf7f2;
+    display:flex;gap:12px;padding:8px 0;font-size:.95rem;color:#FFFFFF;
   }
   .cta-list li::before{content:"✓";font-weight:900;flex-shrink:0;}
 
@@ -569,7 +569,7 @@
   .form-row input, .form-row select, .form-row textarea{
     width:100%;padding:12px 14px;border:1.5px solid var(--gris-clair);
     border-radius:8px;font-size:.94rem;font-family:inherit;color:var(--bleu-nuit);
-    background:#fbfcfc;
+    background:#FFFFFF;
   }
   .form-row input:focus, .form-row select:focus, .form-row textarea:focus{
     outline:none;border-color:var(--vert-eau);
@@ -588,7 +588,7 @@
 
   /* ---------- Footer ---------- */
   footer{
-    background:var(--bleu-nuit);color:#a9c4bf;padding:60px 0 30px;
+    background:var(--bleu-nuit);color:#C9D1D6;padding:60px 0 30px;
   }
   .footer-grid{
     display:grid;grid-template-columns:1fr;gap:40px;padding-bottom:36px;
@@ -603,7 +603,7 @@
   footer a:hover{color:#fff;}
   .footer-bottom{
     padding-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
-    font-size:.8rem;color:#7d9b96;
+    font-size:.8rem;color:#AEB8BE;
   }
 
   .fade-up{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
@@ -620,10 +620,10 @@
     display:flex;flex-direction:column;height:100%;
     transition:transform .25s ease, box-shadow .25s ease;
   }
-  .service-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(54,63,71,.16);}
+  .service-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(51,63,72,.16);}
   .service-icon{
     width:56px;height:56px;border-radius:14px;
-    background:rgba(74,124,89,.10);color:var(--vert-eau);
+    background:rgba(151,215,0,.10);color:var(--vert-eau);
     display:flex;align-items:center;justify-content:center;
     font-size:1.7rem;margin-bottom:22px;flex-shrink:0;
   }
@@ -648,7 +648,7 @@
     width:48px;height:48px;border-radius:50%;
     background:var(--sable);color:var(--vert-eau);
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia','Iowan Old Style',serif;font-weight:600;font-size:1.3rem;
+    font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:1.3rem;
   }
   .faq-step-role{
     display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
@@ -662,7 +662,7 @@
   }
   .faq-step summary{
     cursor:pointer;list-style:none;padding:16px 0;
-    font-family:'Georgia','Iowan Old Style',serif;font-weight:600;font-size:1rem;
+    font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:1rem;
     color:var(--bleu-nuit);
     display:flex;justify-content:space-between;align-items:center;gap:16px;
   }
@@ -679,6 +679,29 @@ nav a{white-space:nowrap;}
 nav a.is-active{color:var(--vert-eau);border-bottom:2px solid currentColor;padding-bottom:2px;}
 header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 </style>
+<style id="aq-style-klinkup">@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url(/polices/montserrat.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Roboto';font-style:normal;font-weight:100 900;font-display:swap;src:url(/polices/roboto.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}body{font-family:Roboto,Arial,sans-serif;color:#333F48}h1,h2,h3,h4{font-family:Montserrat,Arial,sans-serif;font-weight:700;color:#333F48;letter-spacing:0;text-wrap:balance}h1{font-weight:800}.fade-up{opacity:1!important;transform:none!important}.brand-left .brand-wordmark,.brand-left .brand-divider{display:none}.brand-bar{padding:9px 24px}.brand-right .aquiflor-badge{height:40px}footer img[alt^=Klinkup]{background:#fff;padding:6px 10px;border-radius:6px;height:auto;box-sizing:content-box;opacity:1;filter:none}
+.eyebrow,.service-tag,.fish-card .fish-tag,.faq-step-role{text-transform:none;letter-spacing:0;font-family:Montserrat,Arial,sans-serif;font-weight:700}
+.eyebrow{font-size:14px;line-height:1.4;background:#97D700;color:#333F48!important;padding:5px 12px;border-radius:6px;margin-bottom:16px}
+.service-tag,.fish-card .fish-tag,.faq-step-role{font-size:14px;color:#5A6770}
+.brand-bar{border-top:0}.brand-claim{font-size:13px}.brand-left .brand-word small{font-size:13px}
+.trust-strip{background:#97D700;border:0}.trust-strip-inner{padding:10px 24px}.trust-item{font-size:13.5px;color:#333F48}.trust-item .ico{display:none}.trust-item b{color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:700}
+.logo{font-family:Montserrat,Arial,sans-serif;font-weight:800;letter-spacing:.01em}.logo span{color:#97D700}
+header{background:#fff;backdrop-filter:none}nav a{font-family:Montserrat,Arial,sans-serif;font-weight:500;font-size:15px;color:#333F48}nav a:hover{color:#333F48;box-shadow:0 2px 0 #97D700}nav a.is-active{color:#333F48;font-weight:700;border-bottom:3px solid #97D700}nav a.btn:hover{box-shadow:none}
+.btn{border-radius:8px;font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:16px;padding:13px 22px;letter-spacing:0}.btn-primary{background:#97D700;color:#333F48;box-shadow:none}.btn-primary:hover{background:#333F48;color:#fff;transform:none;box-shadow:none}.btn-ghost{border-color:#333F48;color:#333F48}
+nav a.nav-cta{background:#333F48;color:#fff;padding:10px 18px;font-size:15px;font-weight:700}nav a.nav-cta:hover{background:#97D700;color:#333F48}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #97D700;outline-offset:2px}
+.hero{background:#333F48;padding:64px 0 72px}.hero h1{color:#fff;font-size:clamp(2rem,4vw,3rem);line-height:1.14}.hero p.lead{color:#E6EAEC}.hero p.hero-note{color:#fff;font-weight:500}.hero .btn-ghost{border-color:#fff;color:#fff}.hero .btn-ghost:hover{background:#fff;color:#333F48}.hero .btn-primary:hover{background:#fff;color:#333F48}.hero figcaption,.hero .gallery-cap{color:#D5DBDF}
+.photo,.gallery-grid img{border-radius:10px;box-shadow:none}
+.service-card,.crosslink-card,.approach-card,.valo-card,.fish-card,.cause-item,.audience-card,.faq-step details{border-radius:10px;box-shadow:none;border:1px solid #DDE1E4}.service-card:hover{transform:none;box-shadow:none;border-color:#333F48}
+.service-icon,.icon{background:#F3F3F3;border-radius:10px;color:#333F48}.service-icon{width:68px;height:68px}
+.dot{background:#97D700}.step-num,.approach-num,.faq-marker{background:#97D700;color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:800;border-radius:10px}
+.approach-card h3{text-transform:none;letter-spacing:0;font-size:1.2rem;color:#333F48}.valo-card h4{text-transform:none;letter-spacing:0;font-size:1rem}
+.valo-list li::before,.intervention-grid li::before,.step-body li::before{content:"";width:8px;height:8px;background:#97D700;border-radius:2px;flex-shrink:0;margin-top:.55em}
+.check{border-radius:6px}.info-box{background:#F1F8DF;border:0;border-radius:10px}.info-box strong,.info-box a{color:#333F48}
+.cta-section{background:#333F48}.cta-list li::before{color:#97D700}.form-card{border-radius:10px;box-shadow:none}.form-row input,.form-row select,.form-row textarea{border-color:#87929A}.form-row input:focus,.form-row select:focus,.form-row textarea:focus{border-color:#333F48;box-shadow:0 0 0 3px #97D700}.form-card .btn-primary:hover{background:#333F48}
+.faq-step summary{font-family:Montserrat,Arial,sans-serif;font-weight:700}.faq-step summary::after{color:#333F48}
+footer h4{text-transform:none;letter-spacing:0;font-size:1rem}footer a:hover{color:#97D700}
+@media(max-width:680px){.brand-left .brand-word{display:none}.brand-bar-inner{gap:8px;flex-wrap:nowrap}.brand-right{flex-wrap:nowrap;gap:8px}.brand-right .aquiflor-badge{height:34px}.brand-claim{font-size:12px;line-height:1.3}section{padding:56px 0}main table{display:block;max-width:100%;overflow-x:auto}.table-wrap{overflow-x:auto}.trust-item:nth-child(n+2){display:none}}</style>
 </head>
 <body>
 
@@ -736,8 +759,8 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
     <div class="container">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow">AQUIKLIN — le pôle eau de Klinkup</span>
-          <h1>Aquiklin — comprendre et améliorer l'équilibre de votre étang</h1>
+          <span class="eyebrow">AQUIKLIN, le pôle eau de Klinkup</span>
+          <h1>Aquiklin : comprendre et améliorer l'équilibre de votre étang</h1>
           <p class="lead">Analyse de l'eau, gestion des lentilles d'eau et îlots végétalisés : trois approches complémentaires pour comprendre votre plan d'eau et agir de manière adaptée.</p>
           <p class="hero-note">Chaque étang est différent. Avant d'intervenir, nous cherchons à comprendre les causes du déséquilibre observé.</p>
           <div class="hero-actions">
@@ -762,7 +785,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
       <div class="services-grid">
 
         <div class="service-card">
-          <div class="service-icon">🔬</div>
+          <div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6h12M20 6v13L10 37a4 4 0 0 0 4 6h20a4 4 0 0 0 4-6L28 19V6"/><g stroke="#97D700"><path d="M15 31h18"/></g></svg></div>
           <span class="service-tag ext">Analyse</span>
           <h3>Analyse et diagnostic de l'eau</h3>
           <p class="desc">Analysez les principaux paramètres de votre étang et obtenez une première interprétation de son équilibre afin de mieux comprendre les causes possibles des problèmes observés.</p>
@@ -770,7 +793,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
         </div>
 
         <div class="service-card">
-          <div class="service-icon">🌿</div>
+          <div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="8"/><circle cx="32" cy="22" r="7"/><path d="M17 17l6 7M32 22l-6 5M24 25v7"/><g stroke="#97D700"><path d="M5 39 Q10 35 15 39 T25 39 T35 39 T44 39"/><path d="M5 44 Q10 40 15 44 T25 44 T35 44 T44 44"/></g></svg></div>
           <span class="service-tag">Traitement</span>
           <h3>Gestion des lentilles d'eau</h3>
           <p class="desc">Les lentilles visibles à la surface peuvent être le symptôme d'un déséquilibre du plan d'eau. Aquiklin intervient pour limiter leur prolifération lorsque cela est nécessaire, mais aussi pour rechercher les conditions qui favorisent leur développement.</p>
@@ -778,7 +801,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
         </div>
 
         <div class="service-card">
-          <div class="service-icon">🌸</div>
+          <div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="12" r="4"/><path d="M24 16v16M24 26c-6 0-9-3-9-8 6 0 9 3 9 8M24 28c6 0 9-3 9-8-6 0-9 3-9 8M10 33h28"/><g stroke="#97D700"><path d="M5 39 Q10 35 15 39 T25 39 T35 39 T44 39"/></g></svg></div>
           <span class="service-tag ext">Configurateur</span>
           <h3>Îlots végétalisés flottants</h3>
           <p class="desc">Une solution végétale intégrée au plan d'eau pouvant contribuer à capter une partie des nutriments, soutenir la biodiversité et améliorer l'intégration paysagère de l'étang.</p>
@@ -800,15 +823,15 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
       <div class="gallery-grid">
         <div>
           <img src="probleme-etang-recouvert.jpg" alt="Plan d'eau envahi par les lentilles d'eau, avant intervention">
-          <p class="gallery-cap">Avant — surface recouverte de lentilles d'eau</p>
+          <p class="gallery-cap">Avant : surface recouverte de lentilles d'eau</p>
         </div>
         <div>
           <img src="oxygenation-fontaine.jpg" alt="Fontaine d'aération en fonctionnement sur un plan d'eau">
-          <p class="gallery-cap">Pendant — oxygénation et remise en mouvement de l'eau</p>
+          <p class="gallery-cap">Pendant : oxygénation et remise en mouvement de l'eau</p>
         </div>
         <div>
           <img src="apres-eau-claire.jpg" alt="Plan d'eau après intervention, eau claire et fontaine d'aération en fonctionnement">
-          <p class="gallery-cap">Après — eau claire et oxygénée</p>
+          <p class="gallery-cap">Après : eau claire et oxygénée</p>
         </div>
       </div>
       <div style="text-align:center;margin-top:36px;">
@@ -829,28 +852,28 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
       <div class="faq-step">
         <div class="faq-marker">1</div>
         <div>
-          <span class="faq-step-role">Pourquoi un point d'eau — et pourquoi en multiplier</span>
+          <span class="faq-step-role">Pourquoi un point d'eau, et pourquoi en multiplier</span>
           <h3>Ce qu'un bassin apporte, avant même de parler d'entretien</h3>
-          <p class="framing">Qu'il soit communal, urbain ou dans un jardin privé, un point d'eau n'est jamais un simple élément décoratif : c'est une réserve d'eau, un refuge pour la faune et la flore, et — contrairement à une idée reçue — un allié contre les moustiques.</p>
+          <p class="framing">Qu'il soit communal, urbain ou dans un jardin privé, un point d'eau n'est jamais un simple élément décoratif : c'est une réserve d'eau, un refuge pour la faune et la flore, et (contrairement à une idée reçue) un allié contre les moustiques.</p>
 
           <details>
             <summary>Quels sont les bénéfices concrets d'un bassin ou d'un étang ?</summary>
-            <p>Un point d'eau constitue d'abord une réserve d'eau utile — pour l'arrosage, pour tamponner les fortes pluies, parfois pour la lutte contre l'incendie à l'échelle communale. Bien entretenu, il devient aussi un petit écosystème à part entière : il accueille la faune et la flore locales, favorise la biodiversité, et offre un cadre agréable — des fleurs, de petits animaux, des libellules qui viennent s'y poser. C'est un bénéfice à la fois écologique et de qualité de vie, pour une commune comme pour un particulier.</p>
+            <p>Un point d'eau constitue d'abord une réserve d'eau utile (pour l'arrosage, pour tamponner les fortes pluies, parfois pour la lutte contre l'incendie à l'échelle communale. Bien entretenu, il devient aussi un petit écosystème à part entière : il accueille la faune et la flore locales, favorise la biodiversité, et offre un cadre agréable) des fleurs, de petits animaux, des libellules qui viennent s'y poser. C'est un bénéfice à la fois écologique et de qualité de vie, pour une commune comme pour un particulier.</p>
           </details>
 
           <details>
             <summary>Un bassin attire-t-il les moustiques ?</summary>
-            <p>C'est l'inverse d'une eau vivante et équilibrée qui pose problème : ce sont les eaux stagnantes sans vie — coupelles, gouttières bouchées, eau croupie sans prédateurs — qui favorisent les moustiques. Un bassin bien entretenu, avec sa faune (poissons, libellules, amphibiens), héberge au contraire les prédateurs naturels des larves de moustiques, qui les consomment. Un point d'eau équilibré diminue donc fortement leur présence plutôt que de l'augmenter.</p>
+            <p>C'est l'inverse d'une eau vivante et équilibrée qui pose problème : ce sont les eaux stagnantes sans vie (coupelles, gouttières bouchées, eau croupie sans prédateurs) qui favorisent les moustiques. Un bassin bien entretenu, avec sa faune (poissons, libellules, amphibiens), héberge au contraire les prédateurs naturels des larves de moustiques, qui les consomment. Un point d'eau équilibré diminue donc fortement leur présence plutôt que de l'augmenter.</p>
           </details>
 
           <details>
             <summary>Pourquoi multiplier les points d'eau dans un jardin ou sur un territoire communal ?</summary>
-            <p>Chaque bassin est un petit réservoir de biodiversité. Plus il y en a, répartis sur un territoire ou même dans un même jardin, plus ils se relient entre eux comme des étapes pour la faune — insectes, oiseaux, amphibiens — et plus les bénéfices se cumulent : régulation de l'eau, biodiversité, fraîcheur, agrément visuel.</p>
+            <p>Chaque bassin est un petit réservoir de biodiversité. Plus il y en a, répartis sur un territoire ou même dans un même jardin, plus ils se relient entre eux comme des étapes pour la faune (insectes, oiseaux, amphibiens) et plus les bénéfices se cumulent : régulation de l'eau, biodiversité, fraîcheur, agrément visuel.</p>
           </details>
 
           <details>
-            <summary>Un bassin, c'est aussi juste agréable à avoir — c'est vrai ?</summary>
-            <p>Tout à fait, et ce n'est pas un détail secondaire : un point d'eau vivant est esthétique — des fleurs aquatiques, le mouvement de petits animaux, le passage des libellules — et apaisant au quotidien. C'est souvent ce plaisir immédiat qui donne envie de bien l'entretenir, ce qui renforce à son tour tous les autres bénéfices.</p>
+            <summary>Un bassin, c'est aussi juste agréable à avoir, c'est vrai ?</summary>
+            <p>Tout à fait, et ce n'est pas un détail secondaire : un point d'eau vivant est esthétique (des fleurs aquatiques, le mouvement de petits animaux, le passage des libellules) et apaisant au quotidien. C'est souvent ce plaisir immédiat qui donne envie de bien l'entretenir, ce qui renforce à son tour tous les autres bénéfices.</p>
           </details>
         </div>
       </div>
@@ -860,7 +883,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
         <div>
           <span class="faq-step-role">Comment en bénéficier pleinement</span>
           <h3>L'entretenir pour garder un milieu équilibré</h3>
-          <p class="framing">Ces bénéfices ne sont pas automatiques : ils dépendent d'un point d'eau en équilibre. Sans un minimum de suivi, un bassin se dégrade — et c'est justement là qu'intervient le diagnostic.</p>
+          <p class="framing">Ces bénéfices ne sont pas automatiques : ils dépendent d'un point d'eau en équilibre. Sans un minimum de suivi, un bassin se dégrade, et c'est justement là qu'intervient le diagnostic.</p>
 
           <details>
             <summary>Un bassin s'entretient-il tout seul ?</summary>
@@ -869,17 +892,17 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 
           <details>
             <summary>Comment savoir si mon bassin est réellement en bon équilibre ?</summary>
-            <p>C'est le rôle de l'analyse d'eau : mesurer les paramètres clés (azote, phosphore, pH, oxygène dissous...) pour objectiver l'état réel du plan d'eau, au-delà de ce que l'œil perçoit. C'est un diagnostic, pas un traitement — il indique précisément ce qui doit être ajusté avant d'intervenir.</p>
+            <p>C'est le rôle de l'analyse d'eau : mesurer les paramètres clés (azote, phosphore, pH, oxygène dissous...) pour objectiver l'état réel du plan d'eau, au-delà de ce que l'œil perçoit. C'est un diagnostic, pas un traitement : il indique précisément ce qui doit être ajusté avant d'intervenir.</p>
           </details>
 
           <details>
             <summary>À quelle fréquence faut-il faire analyser l'eau de son bassin ?</summary>
-            <p>En routine, une à deux fois par an suffit généralement pour suivre l'évolution du milieu. Une analyse est aussi recommandée dès qu'un signe de déséquilibre apparaît — apparition de lentilles d'eau, eau trouble, odeurs, poissons qui semblent stressés — pour identifier la cause avant d'agir.</p>
+            <p>En routine, une à deux fois par an suffit généralement pour suivre l'évolution du milieu. Une analyse est aussi recommandée dès qu'un signe de déséquilibre apparaît (apparition de lentilles d'eau, eau trouble, odeurs, poissons qui semblent stressés) pour identifier la cause avant d'agir.</p>
           </details>
 
           <details>
             <summary>Que se passe-t-il si on laisse un bassin se déséquilibrer ?</summary>
-            <p>Le milieu perd progressivement ce qui en faisait l'intérêt : prolifération de lentilles ou d'algues, appauvrissement en oxygène, recul de la biodiversité, odeurs désagréables. C'est exactement l'inverse du résultat recherché — d'où l'intérêt d'un suivi préventif plutôt que de n'intervenir qu'une fois le problème visible.</p>
+            <p>Le milieu perd progressivement ce qui en faisait l'intérêt : prolifération de lentilles ou d'algues, appauvrissement en oxygène, recul de la biodiversité, odeurs désagréables. C'est exactement l'inverse du résultat recherché : d'où l'intérêt d'un suivi préventif plutôt que de n'intervenir qu'une fois le problème visible.</p>
           </details>
         </div>
       </div>
@@ -893,7 +916,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 
           <details>
             <summary>Pourquoi mon bassin se couvre-t-il de lentilles d'eau ?</summary>
-            <p>Les lentilles d'eau prolifèrent quand l'eau contient un excès de nutriments — azote et phosphore en particulier. Ce n'est pas une fatalité ni un hasard : c'est un symptôme visible d'un déséquilibre plus profond, le plus souvent identifiable par une analyse d'eau.</p>
+            <p>Les lentilles d'eau prolifèrent quand l'eau contient un excès de nutriments : azote et phosphore en particulier. Ce n'est pas une fatalité ni un hasard : c'est un symptôme visible d'un déséquilibre plus profond, le plus souvent identifiable par une analyse d'eau.</p>
           </details>
 
           <details>
@@ -903,7 +926,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 
           <details>
             <summary>Comment un îlot végétalisé flottant aide-t-il à retrouver l'équilibre ?</summary>
-            <p>Les racines des plantes de l'îlot, immergées dans l'eau, absorbent directement l'excès de nutriments qui nourrit les lentilles et les algues — l'îlot agit comme un filtre vivant. Il offre en même temps un nouvel habitat pour la petite faune (libellules, insectes) et une floraison qui rend le bassin plus agréable à regarder.</p>
+            <p>Les racines des plantes de l'îlot, immergées dans l'eau, absorbent directement l'excès de nutriments qui nourrit les lentilles et les algues : l'îlot agit comme un filtre vivant. Il offre en même temps un nouvel habitat pour la petite faune (libellules, insectes) et une floraison qui rend le bassin plus agréable à regarder.</p>
           </details>
 
           <details>

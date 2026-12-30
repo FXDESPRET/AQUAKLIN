@@ -35,30 +35,30 @@
 <style>
   :root{
     /* Palette alignée sur l'identité KLINKUP / AQUIKLIN (outil de diagnostic) */
-    --bleu-nuit:#363F47;
-    --bleu-fonce:#2b333a;
-    --bleu:#2b333a;
-    --vert-eau:#4a7c59;
-    --vert-clair:#A5D542;
-    --sable:#f4efe4;
+    --bleu-nuit:#333F48;
+    --bleu-fonce:#333F48;
+    --bleu:#333F48;
+    --vert-eau:#333F48;
+    --vert-clair:#97D700;
+    --sable:#F3F3F3;
     --blanc:#ffffff;
-    --gris:#5c6b66;
-    --gris-clair:#e3ddc9;
+    --gris:#5A6770;
+    --gris-clair:#DDE1E4;
     --radius:14px;
-    --ombre:0 10px 30px rgba(54,63,71,.10);
+    --ombre:0 10px 30px rgba(51,63,72,.10);
     font-size:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   html{scroll-behavior:smooth;}
   body{
-    font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+    font-family:Roboto,Arial,sans-serif;
     color:var(--bleu-nuit);
     background:var(--blanc);
     line-height:1.65;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3,h4{
-    font-family:'Georgia', 'Iowan Old Style', serif;
+    font-family:Montserrat,Arial,sans-serif;
     line-height:1.2;
     color:var(--bleu-nuit);
     font-weight:600;
@@ -91,14 +91,14 @@
   /* ---------- Photo placeholders ---------- */
   .photo-slot{
     background:
-      repeating-linear-gradient(135deg, #ece5d4, #ece5d4 10px, #e3ddc9 10px, #e3ddc9 20px);
-    border:2px dashed #c7bc9d;
+      repeating-linear-gradient(135deg, #E9ECEE, #E9ECEE 10px, #DDE1E4 10px, #DDE1E4 20px);
+    border:2px dashed #B9C2C8;
     border-radius:var(--radius);
     display:flex;
     align-items:center;
     justify-content:center;
     text-align:center;
-    color:#6b6252;
+    color:#5A6770;
     font-size:.85rem;
     font-style:italic;
     padding:20px;
@@ -147,14 +147,14 @@
   .fish-card h4{font-size:1rem;margin-bottom:8px;}
   .fish-card p{font-size:.88rem;color:var(--gris);}
   .fish-card .credit{
-    font-size:.72rem;color:#93a3a5;margin-top:10px;font-style:italic;
+    font-size:.72rem;color:#6B7780;margin-top:10px;font-style:italic;
   }
   .fish-card .credit a{text-decoration:underline;}
 
   /* ---------- Info box (partenariat Aquiflor) ---------- */
   .info-box{
-    background:rgba(46,139,116,.07);
-    border:1px solid rgba(46,139,116,.25);
+    background:rgba(151,215,0,.07);
+    border:1px solid rgba(151,215,0,.25);
     border-radius:var(--radius);
     padding:22px 24px;
     margin-top:20px;
@@ -247,7 +247,7 @@
   }
   .back-link:hover{color:var(--vert-eau);}
   .logo{
-    font-family:'Georgia',serif;
+    font-family:Montserrat,Arial,sans-serif;
     font-size:1.5rem;
     font-weight:700;
     letter-spacing:.02em;
@@ -273,9 +273,9 @@
   .btn-primary{
     background:var(--bleu-nuit);
     color:#fff;
-    box-shadow:0 8px 20px rgba(54,63,71,.30);
+    box-shadow:0 8px 20px rgba(51,63,72,.30);
   }
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(54,63,71,.4);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(51,63,72,.4);}
   .btn-ghost{
     border-color:var(--bleu-nuit);
     color:var(--bleu-nuit);
@@ -291,7 +291,7 @@
   .hero{
     position:relative;
     padding:70px 0 100px;
-    background:linear-gradient(180deg, #f7f2e6 0%, #ffffff 100%);
+    background:linear-gradient(180deg, #F3F3F3 0%, #ffffff 100%);
     overflow:hidden;
   }
   .hero-grid{
@@ -379,7 +379,7 @@
     width:44px;height:44px;border-radius:50%;
     background:var(--vert-eau);color:#fff;
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia',serif;font-size:1.05rem;font-weight:700;
+    font-family:Montserrat,Arial,sans-serif;font-size:1.05rem;font-weight:700;
     margin-bottom:16px;
   }
   .approach-card h3{font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px;color:var(--vert-eau);}
@@ -410,9 +410,9 @@
   /* ---------- Climate section ---------- */
   .climate{
     background:var(--bleu-nuit);
-    color:#e8f2f0;
+    color:#FFFFFF;
   }
-  .climate .section-head p{color:#b8d2ce;}
+  .climate .section-head p{color:#D5DBDF;}
   .climate h2{color:#fff;}
   .climate-cols{
     display:grid;grid-template-columns:1fr;gap:36px;
@@ -425,7 +425,7 @@
     padding:30px;
   }
   .climate-card h3{color:#fff;font-size:1.2rem;margin-bottom:12px;}
-  .climate-card p{color:#c9dcd9;font-size:.96rem;}
+  .climate-card p{color:#D5DBDF;font-size:.96rem;}
   .climate-card p + p{margin-top:12px;}
 
   /* ---------- Method / steps ---------- */
@@ -442,7 +442,7 @@
     width:52px;height:52px;border-radius:50%;
     background:var(--vert-eau);color:#fff;
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia',serif;font-size:1.2rem;font-weight:700;
+    font-family:Montserrat,Arial,sans-serif;font-size:1.2rem;font-weight:700;
   }
   .step-body h3{font-size:1.2rem;margin-bottom:8px;}
   .step-body p.desc{color:var(--gris);margin-bottom:14px;font-size:.97rem;}
@@ -499,11 +499,11 @@
   .cta-grid{display:grid;grid-template-columns:1fr;gap:48px;}
   @media(min-width:900px){.cta-grid{grid-template-columns:1fr 1fr;}}
   .cta-section h2{color:#fff;}
-  .cta-section .eyebrow{color:#d7f2ea;}
-  .cta-section p.lead{color:#eaf7f2;}
+  .cta-section .eyebrow{color:#FFFFFF;}
+  .cta-section p.lead{color:#FFFFFF;}
   .cta-list{margin-top:24px;}
   .cta-list li{
-    display:flex;gap:12px;padding:8px 0;font-size:.95rem;color:#eaf7f2;
+    display:flex;gap:12px;padding:8px 0;font-size:.95rem;color:#FFFFFF;
   }
   .cta-list li::before{content:"✓";font-weight:900;flex-shrink:0;}
 
@@ -522,7 +522,7 @@
   .form-row input, .form-row select, .form-row textarea{
     width:100%;padding:12px 14px;border:1.5px solid var(--gris-clair);
     border-radius:8px;font-size:.94rem;font-family:inherit;color:var(--bleu-nuit);
-    background:#fbfcfc;
+    background:#FFFFFF;
   }
   .form-row input:focus, .form-row select:focus, .form-row textarea:focus{
     outline:none;border-color:var(--vert-eau);
@@ -541,7 +541,7 @@
 
   /* ---------- Footer ---------- */
   footer{
-    background:var(--bleu-nuit);color:#a9c4bf;padding:60px 0 30px;
+    background:var(--bleu-nuit);color:#C9D1D6;padding:60px 0 30px;
   }
   .footer-grid{
     display:grid;grid-template-columns:1fr;gap:40px;padding-bottom:36px;
@@ -556,7 +556,7 @@
   footer a:hover{color:#fff;}
   .footer-bottom{
     padding-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
-    font-size:.8rem;color:#7d9b96;
+    font-size:.8rem;color:#AEB8BE;
   }
 
   .fade-up{opacity:0;transform:translateY(18px);transition:opacity .6s ease, transform .6s ease;}
@@ -573,10 +573,10 @@
     display:flex;flex-direction:column;height:100%;
     transition:transform .25s ease, box-shadow .25s ease;
   }
-  .service-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(54,63,71,.16);}
+  .service-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(51,63,72,.16);}
   .service-icon{
     width:56px;height:56px;border-radius:14px;
-    background:rgba(74,124,89,.10);color:var(--vert-eau);
+    background:rgba(151,215,0,.10);color:var(--vert-eau);
     display:flex;align-items:center;justify-content:center;
     font-size:1.7rem;margin-bottom:22px;flex-shrink:0;
   }
@@ -601,7 +601,7 @@
     width:48px;height:48px;border-radius:50%;
     background:var(--sable);color:var(--vert-eau);
     display:flex;align-items:center;justify-content:center;
-    font-family:'Georgia','Iowan Old Style',serif;font-weight:600;font-size:1.3rem;
+    font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:1.3rem;
   }
   .faq-step-role{
     display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;
@@ -615,7 +615,7 @@
   }
   .faq-step summary{
     cursor:pointer;list-style:none;padding:16px 0;
-    font-family:'Georgia','Iowan Old Style',serif;font-weight:600;font-size:1rem;
+    font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:1rem;
     color:var(--bleu-nuit);
     display:flex;justify-content:space-between;align-items:center;gap:16px;
   }
@@ -629,7 +629,7 @@
   .obs-kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
   @media(min-width:800px){.obs-kpis{grid-template-columns:repeat(3,1fr);}}
   .obs-kpi{background:#fff;border:1px solid var(--gris-clair);border-radius:var(--radius);padding:22px 20px;box-shadow:var(--ombre);}
-  .obs-kpi b{display:block;font-family:'Georgia',serif;font-size:2rem;color:var(--vert-eau);line-height:1.1;}
+  .obs-kpi b{display:block;font-family:Montserrat,Arial,sans-serif;font-size:2rem;color:var(--vert-eau);line-height:1.1;}
   .obs-kpi span{font-size:.88rem;color:var(--gris);}
   .obs-note{font-size:.86rem;color:var(--gris);margin-top:18px;}
   .obs-table{width:100%;border-collapse:collapse;margin-top:26px;font-size:.92rem;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--ombre);}
@@ -662,6 +662,29 @@ nav a{white-space:nowrap;}
 nav a.is-active{color:var(--vert-eau);border-bottom:2px solid currentColor;padding-bottom:2px;}
 header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 </style>
+<style id="aq-style-klinkup">@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url(/polices/montserrat.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face{font-family:'Roboto';font-style:normal;font-weight:100 900;font-display:swap;src:url(/polices/roboto.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}body{font-family:Roboto,Arial,sans-serif;color:#333F48}h1,h2,h3,h4{font-family:Montserrat,Arial,sans-serif;font-weight:700;color:#333F48;letter-spacing:0;text-wrap:balance}h1{font-weight:800}.fade-up{opacity:1!important;transform:none!important}.brand-left .brand-wordmark,.brand-left .brand-divider{display:none}.brand-bar{padding:9px 24px}.brand-right .aquiflor-badge{height:40px}footer img[alt^=Klinkup]{background:#fff;padding:6px 10px;border-radius:6px;height:auto;box-sizing:content-box;opacity:1;filter:none}
+.eyebrow,.service-tag,.fish-card .fish-tag,.faq-step-role{text-transform:none;letter-spacing:0;font-family:Montserrat,Arial,sans-serif;font-weight:700}
+.eyebrow{font-size:14px;line-height:1.4;background:#97D700;color:#333F48!important;padding:5px 12px;border-radius:6px;margin-bottom:16px}
+.service-tag,.fish-card .fish-tag,.faq-step-role{font-size:14px;color:#5A6770}
+.brand-bar{border-top:0}.brand-claim{font-size:13px}.brand-left .brand-word small{font-size:13px}
+.trust-strip{background:#97D700;border:0}.trust-strip-inner{padding:10px 24px}.trust-item{font-size:13.5px;color:#333F48}.trust-item .ico{display:none}.trust-item b{color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:700}
+.logo{font-family:Montserrat,Arial,sans-serif;font-weight:800;letter-spacing:.01em}.logo span{color:#97D700}
+header{background:#fff;backdrop-filter:none}nav a{font-family:Montserrat,Arial,sans-serif;font-weight:500;font-size:15px;color:#333F48}nav a:hover{color:#333F48;box-shadow:0 2px 0 #97D700}nav a.is-active{color:#333F48;font-weight:700;border-bottom:3px solid #97D700}nav a.btn:hover{box-shadow:none}
+.btn{border-radius:8px;font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:16px;padding:13px 22px;letter-spacing:0}.btn-primary{background:#97D700;color:#333F48;box-shadow:none}.btn-primary:hover{background:#333F48;color:#fff;transform:none;box-shadow:none}.btn-ghost{border-color:#333F48;color:#333F48}
+nav a.nav-cta{background:#333F48;color:#fff;padding:10px 18px;font-size:15px;font-weight:700}nav a.nav-cta:hover{background:#97D700;color:#333F48}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #97D700;outline-offset:2px}
+.hero{background:#333F48;padding:64px 0 72px}.hero h1{color:#fff;font-size:clamp(2rem,4vw,3rem);line-height:1.14}.hero p.lead{color:#E6EAEC}.hero p.hero-note{color:#fff;font-weight:500}.hero .btn-ghost{border-color:#fff;color:#fff}.hero .btn-ghost:hover{background:#fff;color:#333F48}.hero .btn-primary:hover{background:#fff;color:#333F48}.hero figcaption,.hero .gallery-cap{color:#D5DBDF}
+.photo,.gallery-grid img{border-radius:10px;box-shadow:none}
+.service-card,.crosslink-card,.approach-card,.valo-card,.fish-card,.cause-item,.audience-card,.faq-step details{border-radius:10px;box-shadow:none;border:1px solid #DDE1E4}.service-card:hover{transform:none;box-shadow:none;border-color:#333F48}
+.service-icon,.icon{background:#F3F3F3;border-radius:10px;color:#333F48}.service-icon{width:68px;height:68px}
+.dot{background:#97D700}.step-num,.approach-num,.faq-marker{background:#97D700;color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:800;border-radius:10px}
+.approach-card h3{text-transform:none;letter-spacing:0;font-size:1.2rem;color:#333F48}.valo-card h4{text-transform:none;letter-spacing:0;font-size:1rem}
+.valo-list li::before,.intervention-grid li::before,.step-body li::before{content:"";width:8px;height:8px;background:#97D700;border-radius:2px;flex-shrink:0;margin-top:.55em}
+.check{border-radius:6px}.info-box{background:#F1F8DF;border:0;border-radius:10px}.info-box strong,.info-box a{color:#333F48}
+.cta-section{background:#333F48}.cta-list li::before{color:#97D700}.form-card{border-radius:10px;box-shadow:none}.form-row input,.form-row select,.form-row textarea{border-color:#87929A}.form-row input:focus,.form-row select:focus,.form-row textarea:focus{border-color:#333F48;box-shadow:0 0 0 3px #97D700}.form-card .btn-primary:hover{background:#333F48}
+.faq-step summary{font-family:Montserrat,Arial,sans-serif;font-weight:700}.faq-step summary::after{color:#333F48}
+footer h4{text-transform:none;letter-spacing:0;font-size:1rem}footer a:hover{color:#97D700}
+@media(max-width:680px){.brand-left .brand-word{display:none}.brand-bar-inner{gap:8px;flex-wrap:nowrap}.brand-right{flex-wrap:nowrap;gap:8px}.brand-right .aquiflor-badge{height:34px}.brand-claim{font-size:12px;line-height:1.3}section{padding:56px 0}main table{display:block;max-width:100%;overflow-x:auto}.table-wrap{overflow-x:auto}.trust-item:nth-child(n+2){display:none}}</style>
 </head>
 <body>
 
@@ -829,9 +852,9 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
   <div class="container">
     <div class="section-head center"><span class="eyebrow">Et ensuite ?</span><h2>Du repérage à la solution durable</h2></div>
     <div class="services-grid">
-      <div class="service-card"><div class="service-icon">🔬</div><span class="service-tag ext">Diagnostic</span><h3>Analyse de l'eau</h3><p class="desc">Comprendre l'équilibre de votre plan d'eau à partir de ses paramètres et de vos observations.</p><a href="https://aquiklin-analyse-d-eau.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary">Analyser mon eau</a></div>
-      <div class="service-card"><div class="service-icon">🌿</div><span class="service-tag">Traitement</span><h3>Lentilles d'eau</h3><p class="desc">Gérer une prolifération visible et rechercher les facteurs qui la favorisent.</p><a href="traitement-lentilles.html" class="btn btn-primary">Traiter les lentilles</a></div>
-      <div class="service-card"><div class="service-icon">🪴</div><span class="service-tag ext">Solution durable</span><h3>Îlots végétalisés</h3><p class="desc">Améliorer durablement la qualité de l'eau grâce à des plantes épuratrices.</p><a href="https://ilot-flotant.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary">Configurer un îlot</a></div>
+      <div class="service-card"><div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6h12M20 6v13L10 37a4 4 0 0 0 4 6h20a4 4 0 0 0 4-6L28 19V6"/><g stroke="#97D700"><path d="M15 31h18"/></g></svg></div><span class="service-tag ext">Diagnostic</span><h3>Analyse de l'eau</h3><p class="desc">Comprendre l'équilibre de votre plan d'eau à partir de ses paramètres et de vos observations.</p><a href="https://aquiklin-analyse-d-eau.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary">Analyser mon eau</a></div>
+      <div class="service-card"><div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="8"/><circle cx="32" cy="22" r="7"/><path d="M17 17l6 7M32 22l-6 5M24 25v7"/><g stroke="#97D700"><path d="M5 39 Q10 35 15 39 T25 39 T35 39 T44 39"/><path d="M5 44 Q10 40 15 44 T25 44 T35 44 T44 44"/></g></svg></div><span class="service-tag">Traitement</span><h3>Lentilles d'eau</h3><p class="desc">Gérer une prolifération visible et rechercher les facteurs qui la favorisent.</p><a href="traitement-lentilles.html" class="btn btn-primary">Traiter les lentilles</a></div>
+      <div class="service-card"><div class="service-icon"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#333F48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="12" r="4"/><path d="M24 16v16M24 26c-6 0-9-3-9-8 6 0 9 3 9 8M24 28c6 0 9-3 9-8-6 0-9 3-9 8M10 33h28"/><g stroke="#97D700"><path d="M5 39 Q10 35 15 39 T25 39 T35 39 T44 39"/></g></svg></div><span class="service-tag ext">Solution durable</span><h3>Îlots végétalisés</h3><p class="desc">Améliorer durablement la qualité de l'eau grâce à des plantes épuratrices.</p><a href="https://ilot-flotant.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary">Configurer un îlot</a></div>
     </div>
   </div>
 </section>
