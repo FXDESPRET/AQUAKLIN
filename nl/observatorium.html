@@ -686,7 +686,7 @@ header .nav-wrap > .logo{font-size:1.5rem;margin-right:16px;}
 .eyebrow{font-size:14px;line-height:1.4;background:#97D700;color:#333F48!important;padding:5px 12px;border-radius:6px;margin-bottom:16px}
 .service-tag,.fish-card .fish-tag,.faq-step-role{font-size:14px;color:#5A6770}
 .brand-bar{border-top:0}.brand-claim{font-size:13px}.brand-left .brand-word small{font-size:13px}
-#heroEx:has(.obs-empty){display:none}.trust-strip{background:#97D700;border:0}.trust-strip-inner{padding:10px 24px}.trust-item{font-size:13.5px;color:#333F48}.trust-item .ico{display:none}.trust-item b{color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:700}
+#heroEx:has(.obs-empty),.hero-grid:has(#heroEx>:not(.obs-empty)) #heroCas{display:none}#heroCas{align-self:start;background:#fff;border-radius:10px;padding:22px;min-width:0}#heroCas h2{font-size:1.2rem;margin:0 0 14px}.cas-vues{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cas-vues img{display:block;width:100%;height:auto;border-radius:8px}.cas-vues p{margin:10px 0 0;font-size:14px;line-height:1.4;color:#5A6770}.cas-vues span{display:block;font-weight:500;color:#333F48}.cas-vues b{display:block;font:800 1.7rem/1.2 Montserrat,Arial,sans-serif;color:#333F48}.cas-bas{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:16px}.cas-bas small{font-size:12.5px;color:#5A6770}#heroCas .btn-primary:hover{background:#333F48;color:#fff}.trust-strip{background:#97D700;border:0}.trust-strip-inner{padding:10px 24px}.trust-item{font-size:13.5px;color:#333F48}.trust-item .ico{display:none}.trust-item b{color:#333F48;font-family:Montserrat,Arial,sans-serif;font-weight:700}
 .logo{font-family:Montserrat,Arial,sans-serif;font-weight:800;letter-spacing:.01em}.logo span{color:#97D700}
 header{background:#fff;backdrop-filter:none}nav a{font-family:Montserrat,Arial,sans-serif;font-weight:500;font-size:15px;color:#333F48}nav a:hover{color:#333F48;box-shadow:0 2px 0 #97D700}nav a.is-active{color:#333F48;font-weight:700;border-bottom:3px solid #97D700}nav a.btn:hover{box-shadow:none}
 .btn{border-radius:8px;font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:16px;padding:13px 22px;letter-spacing:0}.btn-primary{background:#97D700;color:#333F48;box-shadow:none}.btn-primary:hover{background:#333F48;color:#fff;transform:none;box-shadow:none}.btn-ghost{border-color:#333F48;color:#333F48}
@@ -769,7 +769,8 @@ footer h4{text-transform:none;letter-spacing:0;font-size:1rem}footer a:hover{col
         <a href="/demo" class="btn btn-ghost">Bekijk een voorbeeld in de demo</a>
       </div>
     </div>
-    <div class="obs-ex" style="margin:0" id="heroEx">
+    <div id="heroCas"><h2>Een vijver in Floreffe, vanuit de lucht</h2><div class="cas-vues"><div><img src="/images/etang-floreffe-2019.jpg" width="780" height="720" alt="Luchtfoto van de vijver in juni 2019, bijna volledig open water"><p><span>Juni 2019</span><b>8%</b> van het oppervlak bedekt (schatting)</p></div><div><img src="/images/etang-floreffe-2024.jpg" width="780" height="720" alt="Luchtfoto van dezelfde vijver in augustus 2024, grotendeels bedekt met vegetatie"><p><span>Augustus 2024</span><b>67%</b> van het oppervlak bedekt (schatting)</p></div></div><div class="cas-bas"><a href="/demo/floreffe-2024" class="btn btn-primary">Bekijk dit geval</a><small>Orthophotos © Service public de Wallonie</small></div></div>
+      <div class="obs-ex" style="margin:0" id="heroEx">
       <div class="obs-empty">Voorbeeld wordt geladen…</div>
     </div>
   </div>
